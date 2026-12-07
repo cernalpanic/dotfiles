@@ -2,7 +2,7 @@
   export PATH=$HOME/bin:/usr/local/bin:$PATH
 
 # Path to your oh-my-zsh installation.
-  export ZSH=/home/tholdman/.oh-my-zsh
+  export ZSH=$HOME/.oh-my-zsh
 
 # Set name of the theme to load. Optionally, if you set this to "random"
 # it'll load a random theme each time that oh-my-zsh is loaded.
@@ -52,7 +52,7 @@ ZSH_THEME="candy"
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git tmux geeknote branch colorize compleat geeknote vi-mode vim-interaction themes tig history history-substring-search)
+plugins=(git tmux branch colorize compleat vi-mode vim-interaction themes tig history history-substring-search)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -89,4 +89,5 @@ source $ZSH/oh-my-zsh.sh
 alias ll="ls -lahG"
 alias bb="bundle exec rake rsync:tholdman.beta"
 alias zz="source ~/.zshrc"
+alias martin="ssh tholdman@martin.fbsdata.com"
 
